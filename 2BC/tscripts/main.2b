@@ -1,0 +1,7 @@
+introduce "func.2b" ~! Quotation marks for introduce mean a relative file, while <> mean absolute paths or user paths
+
+int main() =
+{
+	return {Basic Operation};
+	return 0;
+}

@@ -1,0 +1,41 @@
+~! Enumerations
+int main =
+{
+	enum("Flavor") = ("Chocolate", "Vanilla", "Mint", "Strawberry");
+	
+	favorite_flavor(string) = ("{Flavor[1]}"); ~! This also works for enumerations
+	worst_flavor(string) = ("{Strawberry}"); ~! This also works
+
+	printf("Favorite Flavor: {favorite_flavor}/n");
+	printf("Worst Flavor: {worst_flavor}/n");
+	return 0;
+}
+
+~! Switch statements
+int main(child) =
+{
+	switch("Days") = 
+	{
+		 "Sunday" do;
+			printf("It is Sunday!/n");
+		enddo;
+		"Monday" do;
+			printf("It is Monday!/n");
+		enddo;
+		"Tuesday" do;
+			printf("It is Tuesday!/n");
+		enddo;
+		"Wednesday" do;
+			printf("It is Wednesday!/n");
+		enddo;
+		"Thursday" do;
+			printf("It is Thursday!/n")
+		enddo;
+		"Friday" do;
+			printf("It is Friday!/n");
+		enddo; 
+	}
+
+	Today(string) = ("{Friday}"); ~! Would print "It is Friday!"
+	return 0;
+}

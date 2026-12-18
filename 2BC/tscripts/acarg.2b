@@ -1,0 +1,16 @@
+int main() =
+{
+    func("Accepting Arguments In Functions);
+        start_func(): ~! Defines start of function
+            a(par) + b(par); ~! a & b are paramaters, as defined by par in their parenthesis
+            return(a(par) + b(par));
+        end_func(); ~! Defines end of function, so other code is not confused to be part of the function.
+        return 0; ~! End of main integer
+}
+
+int main(child) =
+{
+    sum(num) = +[5, 3]; ~! Pretty self explanatory
+    printf("Sum: {sum}/n");
+    return 0;
+}

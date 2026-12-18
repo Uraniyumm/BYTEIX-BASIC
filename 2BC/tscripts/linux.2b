@@ -1,0 +1,15 @@
+int main() =
+{
+	a() = (1)
+	b() = (8)
+	return 0;
+}
+
+int main(child) =
+{
+	if a() * b() = 8
+		printf("a*b=8");
+	else:
+		printf("a*b is not 8")
+	return 0;
+}

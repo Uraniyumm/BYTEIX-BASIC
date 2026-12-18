@@ -1,0 +1,22 @@
+struct point [ x(32bc), y(32bc) ];
+struct rec [ id(8bc), val(64bc), tag(16bc) ];
+
+int lib(unclassified) = {
+    constant var "BONUS"() = 2;
+}
+
+int main() = {
+    struct point a() = [1, 2];
+    struct point b() = a();
+    b.x = 50;
+    printf("{a.x}, {b.x}/n");
+
+    struct rec r() = [7, 100000, 300];
+    printf("{r.id} {r.val} {r.tag}/n");
+    r.val = r.val + a.y + BONUS;
+    printf("{r.val}/n");
+
+    struct point z();
+    printf("{z.x} {z.y}/n");
+    return 0;
+}

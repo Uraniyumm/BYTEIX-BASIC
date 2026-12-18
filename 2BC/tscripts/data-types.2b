@@ -1,0 +1,59 @@
+~! Arrays
+int main() =
+{
+    fruits(string) = ("orange", "banana", "apple"); ~! Core Language Change; the parenthesis for variables now do something, they tell the code whether or not its a string or number.
+    printf({fruits[1]}/n); ~! Output: orange
+    printf({fruits[2]}/n); ~! Output: banana
+    printf({fruits[3]}/n); ~! Output: apple
+        fruit.modify =
+        {
+            ("apple") = fruits[1];
+            fruits.add("grape") = fruits[4];
+            fruits.remove("apple");
+        }
+    
+
+    team1_score(num) = [20]; ~! Core Language Change; now numbers are stored in [] and not (), parenthesis are for strings.
+    team2_score(num) = [15];
+        printf({team1_score - team2_score});
+        return 0; ~! End of primary integer
+}
+
+~! Structs
+    int student(subint) =
+{
+    struct Student =
+    {
+        unclassified name(string) = ("char(num) = [50], {name}");
+        unclassified age(num) = [{.num}]; ~! 2BC uses {.num} as a placeholder for a numbers
+        unclassified float gpa(num) = [{.num}];
+    }
+    struct Student s1 = {"Alice", 20, 3.8};
+    struct Student s2 = {0};
+    return 0;
+}
+
+~! Classes
+int pokemon(subint) =
+{
+    class Pokemon =
+    {
+        pokemon_type(string) = ("Normal", "Fire", "Water" "Electric", "Grass", "Ice", "Ground" "Poison", "Flying", "Fighting", "Psychic", "Bug", "Rock", "Ghost", "Dragon", "Dark", "Steel", "Fairy");
+        pokemon_stage(num) = [1, 2, 3];
+        pokemon_health(num) = [{.num}];
+        damage(num) = [{.num}];
+    }
+    return 0;
+}
+
+int pokemon(subchild) =
+{
+    subclass Pikachu(Pokemon) = ~! A child class of a class, that shares modified code
+    {
+        pokemon_type(string) = ("Electric");
+        pokemon_stage(num) = [1];
+        pokemon_health(num) = [100];
+        damage(num) = [10];
+    }
+    return 0;
+}

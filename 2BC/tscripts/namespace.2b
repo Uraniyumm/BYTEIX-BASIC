@@ -1,0 +1,16 @@
+int main() =
+{
+	Namespace("Player") =
+	{
+		health(num) = [100];
+		attack_damage(num) = [15];
+
+		func("Data Printing") =
+		{
+			printf("Health: {health}/n");
+			printf("Attack Damage: {attack_damage}/n");
+		}
+	}
+	return {Player} ~! Would run the function as well, because invoking the namespace wakes up all the code inside of it.
+	return 0;
+}

@@ -1,0 +1,16 @@
+int main() =
+{
+	func("Basic Operation") =
+	{
+		x(num) = [10];
+		y(num) = [12];
+
+		if x * y = [120] do;
+			printf("It is 120!/n");
+		enddo;
+		else:
+			printf("It is not 120!/n");
+	}
+	return {Basic Operation};
+	return 0;
+}
